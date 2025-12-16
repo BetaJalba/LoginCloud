@@ -2,14 +2,7 @@
 <?php
     session_start();
 
-    $hostname = "localhost";
-    $username = "root";
-    $password = "";
-    $database = "ilcloud";
-
-    $conn = new mysqli($hostnamem, $username, $password, $database);
-
-    if (!isset($_SESSION['user']) || !isset($_SESSION['pass_hash']))
+    if (!isset($_SESSION['user']) || !isset($_SESSION['pass']))
         header("location: accedi.html", true);
 ?>
 

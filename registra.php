@@ -7,6 +7,8 @@
 </head>
 <body>
     <form action="index.php" method="post">
+        <input type="hidden" name="type" value="register">
+
         <label for="username">Username:</label><br>
         <input type="text" id="username" name="username" required><br><br>
 
@@ -16,7 +18,7 @@
         <label for="email">Email:</label><br>
         <input type="text" id="email" name="email" required><br><br>
 
-        <button type="submit">Accedi</button>
+        <button type="submit">Registrati</button>
     </form>
 
     <script>
